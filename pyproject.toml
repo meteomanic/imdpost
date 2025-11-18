@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=42"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wrfpost-mono"
+version = "0.1.0"
+description = "Combined repository for wrfpost_lite and wrfpost_full"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [{name="Auto-generated", email="you@example.com"}]

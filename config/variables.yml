@@ -1,0 +1,24 @@
+# Variable list and plotting options.
+# Users can add or remove variables and set default plotting parameters (cmap, vmin, vmax, scale)
+variables:
+  - name: mslp
+    plot:
+      cmap: viridis
+      units: hPa
+      vmin: 980
+      vmax: 1040
+      scale: linear
+  - name: wind_850
+    plot:
+      cmap: plasma
+      units: m/s
+      vmin: 0
+      vmax: 40
+      scale: linear
+  - name: vorticity_850
+    plot:
+      cmap: bwr
+      units: 1/s
+      vmin: -1e-4
+      vmax: 1e-4
+      scale: symmetric
