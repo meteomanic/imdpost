@@ -9,3 +9,12 @@ description = "Combined repository for wrfpost_lite and wrfpost_full"
 readme = "README.md"
 requires-python = ">=3.8"
 authors = [{name="Auto-generated", email="you@example.com"}]
+
+[tool.setuptools]
+packages = [
+    "wrfpost_full",
+    "wrfpost_lite",
+]
+package-dir = {"" = "."}
+include-package-data = true
+
